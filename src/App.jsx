@@ -1,13 +1,14 @@
+import Register from './components/Register';
+import Login from './components/Login';
 import Navbar from './components/Navbar';
-import Home from './components/Home';
-import Footer from './components/Footer';
 
 function App() {
   return (
     <>
-      <Navbar />
-      <Home />
-      <Footer />
+      <Navbar/>
+      <Register />
+      <hr className="my-5" />
+      <Login />
     </>
   );
 }
